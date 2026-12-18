@@ -124,19 +124,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
               <line x1="70" y1="0" x2="70" y2="114"/><line x1="160" y1="0" x2="160" y2="114"/><line x1="245" y1="0" x2="245" y2="114"/>
               <line x1="325" y1="0" x2="325" y2="114"/><line x1="400" y1="0" x2="400" y2="114"/><line x1="470" y1="0" x2="470" y2="114"/><line x1="535" y1="0" x2="535" y2="114"/>
             </g>
-            <g fill="#efe4d4" opacity=".22"><circle cx="202" cy="57" r="6"/><circle cx="362" cy="57" r="6"/></g>
+            <!-- fret spaces: 4=35, 5=115, 6=202.5, 7=285, 8=362.5, 9=435, 10=502.5; inlays on 5, 7, 9 -->
+            <g fill="#efe4d4" opacity=".22"><circle cx="115" cy="57" r="6"/><circle cx="285" cy="57" r="6"/><circle cx="435" cy="57" r="6"/></g>
             <g stroke="#e9dcc6" opacity=".8">
               <line x1="0" y1="10" x2="560" y2="10" stroke-width="1"/><line x1="0" y1="28.8" x2="560" y2="28.8" stroke-width="1.3"/>
               <line x1="0" y1="47.6" x2="560" y2="47.6" stroke-width="1.6"/><line x1="0" y1="66.4" x2="560" y2="66.4" stroke-width="2"/>
               <line x1="0" y1="85.2" x2="560" y2="85.2" stroke-width="2.4"/><line x1="0" y1="104" x2="560" y2="104" stroke-width="2.8"/>
             </g>
-            <!-- A minor pentatonic box, degrees -->
+            <!-- A minor pentatonic box 1 (frets 5-8), labelled by scale degree; blue note b5 on A string, fret 6 -->
             <g font-family="Instrument Sans,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">
+              <!-- roots: E5, e5, D7 -->
               <g fill="#c9502a"><circle cx="115" cy="104" r="12"/><circle cx="115" cy="10" r="12"/><circle cx="285" cy="66.4" r="12"/></g>
               <g fill="#fff"><text x="115" y="104">1</text><text x="115" y="10">1</text><text x="285" y="66.4">1</text></g>
-              <g fill="#efe4d4"><circle cx="285" cy="104" r="12"/><circle cx="115" cy="85.2" r="12"/><circle cx="285" cy="85.2" r="12"/><circle cx="115" cy="66.4" r="12"/><circle cx="285" cy="47.6" r="12"/><circle cx="115" cy="47.6" r="12"/><circle cx="115" cy="28.8" r="12"/><circle cx="285" cy="28.8" r="12"/><circle cx="285" cy="10" r="12"/></g>
-              <g fill="#2b201a"><text x="285" y="104">♭3</text><text x="115" y="85.2">4</text><text x="285" y="85.2">5</text><text x="115" y="66.4">♭7</text><text x="285" y="47.6">4</text><text x="115" y="47.6">♭3</text><text x="115" y="28.8">5</text><text x="285" y="28.8">♭7</text><text x="285" y="10">♭3</text></g>
-              <g fill="#2f7a5f"><circle cx="205" cy="85.2" r="12"/></g><text x="205" y="85.2" fill="#fff">♭5</text>
+              <!-- fret 5: B 5, G b3, D b7, A 4 | fret 7: G 4, A 5 | fret 8: e b3, B b7, E b3 -->
+              <g fill="#efe4d4">
+                <circle cx="115" cy="28.8" r="12"/><circle cx="115" cy="47.6" r="12"/><circle cx="115" cy="66.4" r="12"/><circle cx="115" cy="85.2" r="12"/>
+                <circle cx="285" cy="47.6" r="12"/><circle cx="285" cy="85.2" r="12"/>
+                <circle cx="362.5" cy="10" r="12"/><circle cx="362.5" cy="28.8" r="12"/><circle cx="362.5" cy="104" r="12"/>
+              </g>
+              <g fill="#2b201a">
+                <text x="115" y="28.8">5</text><text x="115" y="47.6">♭3</text><text x="115" y="66.4">♭7</text><text x="115" y="85.2">4</text>
+                <text x="285" y="47.6">4</text><text x="285" y="85.2">5</text>
+                <text x="362.5" y="10">♭3</text><text x="362.5" y="28.8">♭7</text><text x="362.5" y="104">♭3</text>
+              </g>
+              <circle cx="202.5" cy="85.2" r="12" fill="#2f7a5f"/><text x="202.5" y="85.2" fill="#fff">♭5</text>
             </g>
           </g>
         </svg>
@@ -179,7 +190,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <g stroke="#f0b9c9" stroke-width="1" opacity=".35">
             <line x1="0" y1="16" x2="560" y2="16"/><line x1="0" y1="24" x2="560" y2="24"/><line x1="0" y1="32" x2="560" y2="32"/><line x1="0" y1="40" x2="560" y2="40"/><line x1="0" y1="48" x2="560" y2="48"/>
           </g>
-          <g fill="#f6dde5" opacity=".7"><ellipse cx="380" cy="44" rx="5.5" ry="4" transform="rotate(-20 380 44)"/><ellipse cx="380" cy="36" rx="5.5" ry="4" transform="rotate(-20 380 36)"/><ellipse cx="380" cy="28" rx="5.5" ry="4" transform="rotate(-20 380 28)"/></g>
+          <!-- C major triad in treble clef: C4 (ledger line below), E4 (bottom line), G4 (second line) -->
+          <line x1="370" y1="56" x2="390" y2="56" stroke="#f6dde5" stroke-width="1.4" opacity=".9"/>
+          <g fill="#f6dde5" opacity=".8"><ellipse cx="380" cy="56" rx="5.5" ry="4" transform="rotate(-20 380 56)"/><ellipse cx="380" cy="48" rx="5.5" ry="4" transform="rotate(-20 380 48)"/><ellipse cx="380" cy="40" rx="5.5" ry="4" transform="rotate(-20 380 40)"/></g>
           <!-- keyboard -->
           <g transform="translate(0,64)">
             <rect x="0" y="0" width="560" height="126" fill="#120e12"/>
